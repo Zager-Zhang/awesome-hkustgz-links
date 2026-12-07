@@ -29,6 +29,7 @@
 | --- | --- |
 | [Portal - HKUST (GZ)](https://myportal.hkust-gz.edu.cn/) | 大部分网站的官方汇总 |
 | [办事大厅](https://onestop-online.hkust-gz.edu.cn/fp/view?m=fp) | 可办理客房、校园卡、学生证、宿舍等学生事务 |
+| [客房预约](https://reservation.hkust-gz.edu.cn/) | 预约校内客房 |
 
 
 ## E-form 办理
